@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loan Eligibility Checker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>💰 Loan Eligibility Checker</h1>
+    <p>Check loan eligibility quickly and accurately</p>
+</header>
+
+<!-- MAIN -->
+<main class="container">
+
+    <!-- INFO CARDS -->
+    <section class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=800&q=60" alt="Loan">
+            <h3>Loan Analysis</h3>
+            <p>Eligibility based on salary and financial capacity.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=60" alt="Applicant">
+            <h3>Applicant Details</h3>
+            <p>Securely enter personal and income details.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=60" alt="Approval">
+            <h3>Instant Decision</h3>
+            <p>Get loan approval or rejection instantly.</p>
+        </div>
+    </section>
+
+    <!-- FORM -->
+    <section class="form">
+        <h2>Enter Applicant Details</h2>
+
+        <p class="message" id="message"></p>
+
+        <input type="text" id="name" placeholder="Applicant Name (min 3 letters)">
+        <input type="number" id="age" placeholder="Age (18+)">
+        <input type="number" id="salary" placeholder="Monthly Salary ($)">
+        <input type="number" id="loanAmount" placeholder="Requested Loan Amount ($)">
+
+        <button id="checkBtn">Check Eligibility</button>
+    </section>
+
+    <!-- RESULT -->
+    <section class="result" id="result"></section>
+
+    <!-- HISTORY -->
+    <section class="result">
+        <h2>Application History</h2>
+        <ul id="historyList"></ul>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Loan Eligibility Checker | Student Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
